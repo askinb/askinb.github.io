@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our work on misalignment through context confusion was accepted to **ICLR 2027**! [[paper]](https://arxiv.org/abs/2609.38379)
+Misalignment through context confusion was accepted to **ICLR 2027**! [[paper]](https://arxiv.org/abs/2609.38379)
