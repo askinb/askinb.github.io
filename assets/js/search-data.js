@@ -57,6 +57,9 @@ ninja.data = [{
           section: "News",},{id: "news-3-first-authored-papers-were-accepted-to-neurips-2026-emergent-and-subliminal-llm-misalignment-paper-llm-routing-in-federated-settings-paper-asynchronous-fl-with-data-free-knowledge-distillation-paper",
           title: '3 first-authored papers were accepted to NeurIPS 2026! Emergent and subliminal LLM misalignment...',
           description: "",
+          section: "News",},{id: "news-our-work-on-misalignment-through-context-confusion-was-accepted-to-iclr-2027-paper",
+          title: 'Our work on misalignment through context confusion was accepted to ICLR 2027! [paper]...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
